@@ -1,0 +1,8 @@
+
+   PostgreSQL is a relational database management system.   
+
+   
+It stores information in tables.
+
+Tables can be connected using foreign keys.   
+   Python applications can interact with PostgreSQL.
